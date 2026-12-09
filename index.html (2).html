@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EdgeCraft Sharpening | Madison, NJ</title>
+<meta name="description" content="EdgeCraft Sharpening — door-to-door straight-edge knife sharpening in Madison, New Jersey.">
+<style>
+:root{--dark:#14532d;--steel:#166534;--accent:#b91c1c;--light:#f8fafc;--white:#fff;--muted:#64748b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--dark);background:var(--white);line-height:1.55}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 7%;background:#fff;position:sticky;top:0;z-index:5;box-shadow:0 2px 12px #00000012}
+.logo{font-size:1.25rem;font-weight:800}.logo span{color:var(--accent)}nav a{color:var(--dark);text-decoration:none;margin-left:20px;font-weight:700}
+.hero{padding:88px 7%;background:linear-gradient(135deg,#14532d,#166534);color:white}.hero-inner{max-width:900px;margin:auto}.tag{display:inline-block;background:#ffffff18;border:1px solid #ffffff35;padding:8px 13px;border-radius:999px;font-weight:700}
+h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1;margin:20px 0}.hero p{font-size:1.2rem;max-width:700px}.btn{display:inline-block;margin-top:16px;background:var(--accent);color:#fff;padding:14px 22px;border-radius:9px;text-decoration:none;font-weight:800;border:0;cursor:pointer}
+section{padding:70px 7%}.wrap{max-width:1000px;margin:auto}.title{text-align:center;margin-bottom:36px}.title h2{font-size:2.2rem;margin:0 0 8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}.card{border:1px solid #e2e8f0;border-radius:16px;padding:26px;background:#fff;box-shadow:0 8px 24px #0f172a0b}.card h3{margin-top:0}
+.deal{background:#fef2f2;border:2px solid #fecaca}.price{font-size:2rem;font-weight:900;color:var(--accent)}
+.notice{background:#f0fdf4}.notice strong{display:block;font-size:1.1rem;margin-bottom:4px}
+form{max-width:720px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:16px}.full{grid-column:1/-1}
+label{display:block;font-weight:700;margin-bottom:6px}input,select,textarea{width:100%;padding:13px;border:1px solid #cbd5e1;border-radius:9px;font:inherit}textarea{min-height:110px;resize:vertical}
+button.btn{font-size:1rem;width:100%}.small{font-size:.9rem;color:var(--muted)}footer{padding:38px 7%;background:#14532d;color:white;text-align:center}
+footer a{color:#fde68a} @media(max-width:650px){form{grid-template-columns:1fr}.full{grid-column:auto}nav .links{display:none}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">EdgeCraft <span>Sharpening</span></div>
+  <div class="links"><a href="#pricing">Pricing</a><a href="#order">Order</a><a href="#service">Customer Service</a></div>
+</nav>
+
+<header class="hero">
+ <div class="hero-inner">
+  <span class="tag">Serving Madison, New Jersey Only</span>
+  <h1>Bring the edge back.</h1>
+  <p>Professional door-to-door sharpening for straight-edge kitchen knives. We pick up your knives, sharpen them, and return them to you.</p>
+  <p><strong>Christmas Special: Get ready for holiday cooking — 5 knives sharpened for just $50!</strong></p>
+  <a class="btn" href="#order">Place an Order</a>
+ </div>
+</header>
+
+<section id="pricing">
+ <div class="wrap">
+  <div class="title"><h2>Simple Pricing</h2><p>Choose a single knife or sharpen the whole drawer.</p></div>
+  <div class="cards">
+   <div class="card"><h3>Single Knife</h3><div class="price">$20.00</div><p>Professional sharpening for one straight-edge knife.</p></div>
+   <div class="card deal"><h3>Whole Drawer Deal</h3><div class="price">5 for $50</div><p>Get five straight-edge knives sharpened for one package price.</p></div>
+   <div class="card"><h3>Door-to-Door Service</h3><p>Pickup and return service for customers in Madison, NJ.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="notice">
+ <div class="wrap">
+  <div class="cards">
+   <div class="card"><strong>Straight-edge knives only</strong>Serrated knives are not accepted.</div>
+   <div class="card"><strong>Payment</strong>Cash or Venmo.</div>
+   <div class="card"><strong>Service Area</strong>Madison, New Jersey only.</div>
+  </div>
+ </div>
+</section>
+
+<section id="order">
+ <div class="wrap">
+  <div class="title"><h2>Place an Order</h2><p>Send your request and we'll follow up about door-to-door service.</p></div>
+  <form action="https://formspree.io/f/xwlpnazy" method="POST">
+   <div><label for="first">First Name</label><input id="first" name="first_name" required></div>
+   <div><label for="last">Last Name</label><input id="last" name="last_name" required></div>
+   <div class="full"><label for="address">Madison, NJ Address</label><input id="address" name="address" required></div>
+   <div><label for="email">Email</label><input id="email" type="email" name="email" required></div>
+   <div><label for="phone">Phone</label><input id="phone" type="tel" name="phone"></div>
+   <div><label for="quantity">Number of Knives</label><input id="quantity" type="number" min="1" name="number_of_knives" required></div>
+   <div><label for="payment">Payment</label><select id="payment" name="payment_method" required><option value="">Choose one</option><option>Cash</option><option>Venmo</option></select></div>
+   <div class="full"><label for="notes">Notes</label><textarea id="notes" name="notes" placeholder="Anything we should know?"></textarea></div>
+   <input type="hidden" name="_subject" value="New EdgeCraft Sharpening Order">
+   <div class="full"><button class="btn" type="submit">Place Order</button><p class="small">Straight-edge knives only. Service is limited to Madison, NJ.</p></div>
+  </form>
+ </div>
+</section>
+
+<section id="service">
+ <div class="wrap">
+  <div class="title"><h2>Customer Service</h2><p>Questions about an order or our service?</p><p><strong>Jack@Novalis.com</strong></p></div>
+ </div>
+</section>
+
+<footer>© 2026 EdgeCraft Sharpening · Madison, NJ</footer>
+</body>
+</html>
